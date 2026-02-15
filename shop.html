@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja | PlantiFlor - Florista de Luxo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-shop">
+
+    <!-- Flowing Premium Background -->
+    <div class="shop-background">
+        <div class="flow-shape-1"></div>
+        <div class="flow-shape-2"></div>
+        <div class="bg-smooth-overlay"></div>
+    </div>
+
+    <nav class="floating-nav" id="floating-nav">
+        <div class="floating-nav-links">
+            <a href="index.html" class="floating-nav-link">
+                <span>Início</span>
+            </a>
+            <a href="shop.html" class="floating-nav-link">
+                <span>Loja</span>
+            </a>
+            <a href="index.html#about" class="floating-nav-link">
+                <span>Sobre Nós</span>
+            </a>
+            <a href="index.html#footer" class="floating-nav-link highlight">
+                <span>Contacto</span>
+            </a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <img src="assets/img/logoplanti.jpg" alt="Logo PlantiFlor" class="logo-img">
+                <img src="assets/img/logoplanti1.jpg" alt="Logo PlantiFlor Texto" class="logo-img">
+            </a>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 120px;">
+        <h1 class="section-title">Galeria</h1>
+
+        <!-- Category Tabs -->
+        <div class="shop-tabs-container">
+            <div class="shop-tabs-pill">
+                <button class="shop-tab active" onclick="switchCategory('flores', this)">Flores</button>
+                <button class="shop-tab" onclick="switchCategory('plantas', this)">Plantas</button>
+                <div class="nav-lamp" id="nav-lamp"></div>
+            </div>
+        </div>
+
+        <section id="section-flores" class="category-section">
+            <div class="sub-filters">
+                <button class="sub-filter active" onclick="filterFlores('all', this)">Todos</button>
+                <button class="sub-filter" onclick="filterFlores('ramos', this)">Ramos</button>
+                <button class="sub-filter" onclick="filterFlores('festivas', this)">Ocasiões Festivas</button>
+                <button class="sub-filter" onclick="filterFlores('condolencias', this)">Condolências</button>
+            </div>
+
+            <div class="product-grid" id="flores-grid">
+                <!-- Ramos -->
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo1.png" alt="Ramo Exclusivo 1">
+                        <div class="product-overlay">
+                            <h3>Ramo de Autono</h3>
+                            <p class="product-price">45,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo2.png" alt="Ramo Exclusivo 2">
+                        <div class="product-overlay">
+                            <h3>Ramo Silvestre</h3>
+                            <p class="product-price">38,50 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo3.png" alt="Ramo Exclusivo 3">
+                        <div class="product-overlay">
+                            <h3>Ramo Solar</h3>
+                            <p class="product-price">42,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo4.png" alt="Ramo Exclusivo 4">
+                        <div class="product-overlay">
+                            <h3>Ramo Pastel</h3>
+                            <p class="product-price">40,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo5.png" alt="Ramo Exclusivo 5">
+                        <div class="product-overlay">
+                            <h3>Ramo Vibrante</h3>
+                            <p class="product-price">48,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo6.png" alt="Ramo Exclusivo 6">
+                        <div class="product-overlay">
+                            <h3>Ramo Romântico</h3>
+                            <p class="product-price">55,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo7.png" alt="Ramo Exclusivo 7">
+                        <div class="product-overlay">
+                            <h3>Ramo Alegria</h3>
+                            <p class="product-price">35,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo8.png" alt="Ramo Exclusivo 8">
+                        <div class="product-overlay">
+                            <h3>Ramo Doce</h3>
+                            <p class="product-price">39,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-subcat="ramos">
+                    <div class="product-image-container">
+                        <img src="assets/img/ramo9.png" alt="Ramo Exclusivo 9">
+                        <div class="product-overlay">
+                            <h3>Ramo Elegância</h3>
+                            <p class="product-price">60,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Condolências -->
+                <div class="product-card" data-subcat="condolencias">
+                    <div class="product-image-container">
+                        <img src="assets/img/condolencias1.png" alt="Coroa de Condolências">
+                        <div class="product-overlay">
+                            <h3>Paz Eterna</h3>
+                            <p class="product-price">85,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-plantas" class="category-section hidden">
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/img/plant_monstera.png" alt="Monstera Deliciosa">
+                        <div class="product-overlay">
+                            <h3>Monstera Deliciosa</h3>
+                            <p class="product-price">28,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/img/plant_ficus.png" alt="Ficus Lyrata">
+                        <div class="product-overlay">
+                            <h3>Ficus Lyrata</h3>
+                            <p class="product-price">34,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/img/planta1.png" alt="Zamioculca">
+                        <div class="product-overlay">
+                            <h3>Zamioculca</h3>
+                            <p class="product-price">29,90 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/img/planta2.png" alt="Sansevieria">
+                        <div class="product-overlay">
+                            <h3>Sansevieria</h3>
+                            <p class="product-price">25,50 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image-container">
+                        <img src="assets/img/planta3.png" alt="Espada de São Jorge">
+                        <div class="product-overlay">
+                            <h3>Espada de São Jorge</h3>
+                            <p class="product-price">22,00 €</p>
+                            <a href="index.html#footer" class="catalog-btn">Saber Mais</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            function switchCategory(category, btn) {
+                // Update sections
+                document.querySelectorAll('.category-section').forEach(sec => {
+                    sec.classList.add('hidden');
+                });
+                document.getElementById('section-' + category).classList.remove('hidden');
+
+                // Update tabs
+                document.querySelectorAll('.shop-tab').forEach(tab => {
+                    tab.classList.remove('active');
+                });
+                btn.classList.add('active');
+
+                // Update Lamp position
+                const lamp = document.getElementById('nav-lamp');
+                const btnRect = btn.getBoundingClientRect();
+                const containerRect = btn.parentElement.getBoundingClientRect();
+
+                lamp.style.width = btnRect.width + 'px';
+                lamp.style.left = (btnRect.left - containerRect.left) + 'px';
+
+                // Reset sub-filters when switching back to flores
+                if (category === 'flores') {
+                    filterFlores('all', document.querySelector('.sub-filter'));
+                }
+            }
+
+            function filterFlores(subcat, btn) {
+                const products = document.querySelectorAll('#flores-grid .product-card');
+
+                // Update active state of sub-filter buttons
+                document.querySelectorAll('.sub-filter').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                products.forEach(product => {
+                    const productSubcats = product.getAttribute('data-subcat').split(' ');
+                    if (subcat === 'all' || productSubcats.includes(subcat)) {
+                        product.style.display = 'block';
+                    } else {
+                        product.style.display = 'none';
+                    }
+                });
+            }
+
+            // Initialize Lamp position
+            window.addEventListener('load', () => {
+                const activeBtn = document.querySelector('.shop-tab.active');
+                if (activeBtn) {
+                    const lamp = document.getElementById('nav-lamp');
+                    const btnRect = activeBtn.getBoundingClientRect();
+                    const containerRect = activeBtn.parentElement.getBoundingClientRect();
+                    lamp.style.width = btnRect.width + 'px';
+                    lamp.style.left = (btnRect.left - containerRect.left) + 'px';
+                }
+            });
+        </script>
+    </main>
+
+    <footer class="shop-footer">
+        <div class="container" style="text-align: center; padding: 60px 0;">
+            <h3>Deseja fazer uma encomenda personalizada?</h3>
+            <p style="margin-bottom: 30px; color: var(--text-muted);">Entre em contacto connosco para criarmos o seu
+                arranjo ideal.</p>
+            <a href="index.html#footer" class="catalog-btn"
+                style="display: inline-block; padding: 15px 40px; font-size: 1rem;">Contacte-nos</a>
+        </div>
+        <div class="footer-bottom-catalog" style="background: var(--bg-secondary);">
+            &copy; 2026 PlantiFlor. Entrega de flores ao domicílio em Lisboa e Sintra.
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
